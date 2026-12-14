@@ -1,0 +1,14 @@
+C:\Users\Umutc\OneDrive\Desktop\WebZafiyetTarayici\WebZafiyetTarayici\bin\Debug\net10.0\WebZafiyetTarayici.exe
+C:\Users\Umutc\OneDrive\Desktop\WebZafiyetTarayici\WebZafiyetTarayici\bin\Debug\net10.0\WebZafiyetTarayici.deps.json
+C:\Users\Umutc\OneDrive\Desktop\WebZafiyetTarayici\WebZafiyetTarayici\bin\Debug\net10.0\WebZafiyetTarayici.runtimeconfig.json
+C:\Users\Umutc\OneDrive\Desktop\WebZafiyetTarayici\WebZafiyetTarayici\bin\Debug\net10.0\WebZafiyetTarayici.dll
+C:\Users\Umutc\OneDrive\Desktop\WebZafiyetTarayici\WebZafiyetTarayici\bin\Debug\net10.0\WebZafiyetTarayici.pdb
+C:\Users\Umutc\OneDrive\Desktop\WebZafiyetTarayici\WebZafiyetTarayici\obj\Debug\net10.0\WebZafiyetTarayici.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Umutc\OneDrive\Desktop\WebZafiyetTarayici\WebZafiyetTarayici\obj\Debug\net10.0\WebZafiyetTarayici.AssemblyInfoInputs.cache
+C:\Users\Umutc\OneDrive\Desktop\WebZafiyetTarayici\WebZafiyetTarayici\obj\Debug\net10.0\WebZafiyetTarayici.AssemblyInfo.cs
+C:\Users\Umutc\OneDrive\Desktop\WebZafiyetTarayici\WebZafiyetTarayici\obj\Debug\net10.0\WebZafiyetTarayici.csproj.CoreCompileInputs.cache
+C:\Users\Umutc\OneDrive\Desktop\WebZafiyetTarayici\WebZafiyetTarayici\obj\Debug\net10.0\WebZafiyetTarayici.dll
+C:\Users\Umutc\OneDrive\Desktop\WebZafiyetTarayici\WebZafiyetTarayici\obj\Debug\net10.0\refint\WebZafiyetTarayici.dll
+C:\Users\Umutc\OneDrive\Desktop\WebZafiyetTarayici\WebZafiyetTarayici\obj\Debug\net10.0\WebZafiyetTarayici.pdb
+C:\Users\Umutc\OneDrive\Desktop\WebZafiyetTarayici\WebZafiyetTarayici\obj\Debug\net10.0\WebZafiyetTarayici.genruntimeconfig.cache
+C:\Users\Umutc\OneDrive\Desktop\WebZafiyetTarayici\WebZafiyetTarayici\obj\Debug\net10.0\ref\WebZafiyetTarayici.dll

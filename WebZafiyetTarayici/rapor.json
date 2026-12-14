@@ -1,0 +1,46 @@
+{
+  "Hedef": "http://localhost:3000/",
+  "Tarih": "2026-12-14T02:37:13.4598618+03:00",
+  "Bulgular": [
+    {
+      "Seviye": "Orta",
+      "Baslik": "'oturum' çerezinde Secure yok",
+      "Cozum": "Çereze Secure özelliğini ekle."
+    },
+    {
+      "Seviye": "Orta",
+      "Baslik": "'oturum' çerezinde HttpOnly yok",
+      "Cozum": "Çereze HttpOnly özelliğini ekle."
+    },
+    {
+      "Seviye": "Orta",
+      "Baslik": "'oturum' çerezinde SameSite yok",
+      "Cozum": "Çereze SameSite özelliğini ekle."
+    },
+    {
+      "Seviye": "Orta",
+      "Baslik": "Content-Security-Policy başlığı eksik",
+      "Cozum": "Sunucu yanıtına Content-Security-Policy ekle."
+    },
+    {
+      "Seviye": "Düşük",
+      "Baslik": "X-Content-Type-Options başlığı eksik",
+      "Cozum": "Sunucu yanıtına X-Content-Type-Options ekle."
+    },
+    {
+      "Seviye": "Düşük",
+      "Baslik": "Referrer-Policy başlığı eksik",
+      "Cozum": "Sunucu yanıtına Referrer-Policy ekle."
+    },
+    {
+      "Seviye": "Orta",
+      "Baslik": "X-Frame-Options başlığı eksik",
+      "Cozum": "Sunucu yanıtına X-Frame-Options ekle."
+    },
+    {
+      "Seviye": "Bilgi",
+      "Baslik": "CSRF token'ı görünmeyen POST formu",
+      "Cozum": "Formda CSRF koruması olduğunu elle doğrula."
+    }
+  ]
+}
